@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.backspin/mcp",
+  "title": "Backspin",
+  "description": "Direct employer ATS job search across 68 platforms with MCP Apps, job feeds, and watchlists.",
+  "version": "0.6.0",
+  "websiteUrl": "https://backspin.io/docs/mcp",
+  "repository": {
+    "url": "https://github.com/854Labs/backspin-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://backspin.io/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://backspin.io/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.backspin.io/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.backspin.io/mcp/oauth"
+    }
+  ]
+}

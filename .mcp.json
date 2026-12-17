@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "backspin": {
+      "type": "http",
+      "url": "https://mcp.backspin.io/mcp/oauth"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "backspin",
+  "displayName": "Backspin",
+  "version": "0.6.0",
+  "description": "Direct employer ATS job intelligence across 68 hiring platforms with OAuth 2.1, company hiring dossiers, zero-quota Filter Workbench, Job Explorer & Evidence Inspector, Feed Control Center, recurring watchlists, persistent job shortlists, and /v1 sync code generation.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Backspin (854 Labs)",
+    "email": "support@backspin.io",
+    "url": "https://backspin.io"
+  },
+  "homepage": "https://backspin.io/docs/mcp",
+  "repository": "https://github.com/854Labs/backspin-mcp",
+  "license": "MIT",
+  "keywords": [
+    "jobs-api",
+    "ats",
+    "job-search",
+    "job-feeds",
+    "recruiting",
+    "hiring-data",
+    "mcp",
+    "mcp-apps"
+  ],
+  "suggestedPrompts": [
+    "Open the Backspin Filter Workbench to size US commercial electrical jobs with logos and no staffing agencies, preview 10 free sample roles, and estimate a Cavuno XML feed",
+    "Search 10 recent fire alarm technician jobs in Colorado posted in the last 30 days, inspect their verbatim pay and per diem evidence, and save the best matches to my shortlist",
+    "Give me a Backspin company hiring dossier on Pye-Barker Fire & Safety — ATS platforms, open role count, pay transparency, remote share, and sample open roles"
+  ]
+}

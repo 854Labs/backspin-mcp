@@ -1,0 +1,10 @@
+{
+  "name": "backspin",
+  "version": "0.6.0",
+  "description": "Direct employer ATS job search across 68 hiring platforms with OAuth 2.1, company hiring dossiers, free filter sizing, XML/CSV job feeds, and recurring job watchlists.",
+  "mcpServers": {
+    "backspin": {
+      "httpUrl": "https://mcp.backspin.io/mcp/oauth"
+    }
+  }
+}

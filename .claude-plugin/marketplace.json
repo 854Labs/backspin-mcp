@@ -1,0 +1,17 @@
+{
+  "name": "854labs-backspin",
+  "owner": {
+    "name": "854 Labs",
+    "email": "support@backspin.io"
+  },
+  "metadata": {
+    "description": "Official Backspin plugin marketplace by 854 Labs for direct employer ATS job search across 68 platforms, company hiring dossiers, hosted XML/CSV job feeds, and recurring watchlists."
+  },
+  "plugins": [
+    {
+      "name": "backspin",
+      "source": "./",
+      "description": "Direct employer ATS job search across 68 hiring platforms with OAuth 2.1, company hiring dossiers, free filter sizing, 3 interactive MCP Apps, hosted XML/CSV feeds, and recurring job watchlists."
+    }
+  ]
+}
