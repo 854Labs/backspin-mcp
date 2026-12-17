@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "backspin",
+      "name": "backspin-jobs",
       "source": "./",
       "description": "Direct employer ATS job search across 68 hiring platforms with OAuth 2.1, company hiring dossiers, free filter sizing, 3 interactive MCP Apps, hosted XML/CSV feeds, and recurring job watchlists."
     }

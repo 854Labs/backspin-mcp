@@ -51,7 +51,7 @@ Or add this repository as a Claude Code plugin marketplace to get both the MCP s
 
 ```bash
 /plugin marketplace add 854Labs/backspin-mcp
-/plugin install backspin@854labs-backspin
+/plugin install backspin-jobs@854labs-backspin
 ```
 
 ### ChatGPT

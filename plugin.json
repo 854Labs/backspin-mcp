@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "backspin",
   "displayName": "Backspin",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Direct employer ATS job intelligence across 68 hiring platforms with OAuth 2.1, company hiring dossiers, zero-quota Filter Workbench, Job Explorer & Evidence Inspector, Feed Control Center, recurring watchlists, persistent job shortlists, and /v1 sync code generation.",
   "logo": "assets/logo.svg",
   "author": {

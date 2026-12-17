@@ -1,7 +1,7 @@
 {
-  "name": "backspin",
+  "name": "backspin-jobs",
   "displayName": "Backspin",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Direct employer ATS job search across 68 hiring platforms with OAuth 2.1, company hiring dossiers, zero-quota filter sizing, 3 interactive MCP Apps, hosted XML/CSV feeds, and recurring watchlists.",
   "author": {
     "name": "854 Labs",
@@ -9,8 +9,11 @@
     "url": "https://backspin.io/"
   },
   "homepage": "https://backspin.io/docs/mcp",
-  "repository": "https://github.com/854Labs/backspin-mcp",
+  "documentationUrl": "https://backspin.io/docs/mcp",
+  "supportUrl": "https://backspin.io/contact/",
+  "termsOfServiceUrl": "https://backspin.io/legal/terms",
   "privacyPolicyUrl": "https://backspin.io/legal/privacy",
+  "repository": "https://github.com/854Labs/backspin-mcp",
   "license": "MIT",
   "keywords": [
     "jobs-api",
