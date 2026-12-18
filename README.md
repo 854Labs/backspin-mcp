@@ -1,5 +1,7 @@
 # Backspin MCP Plugin & Agent Skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-854labs-backspin-mcp-4c083f01/badge.svg)](https://www.tensorblock.co/mcp/servers/github-854labs-backspin-mcp-4c083f01)
+
 **Backspin** provides a hosted Streamable HTTP Model Context Protocol (MCP) server (`https://mcp.backspin.io/mcp/oauth`) connecting AI assistants and coding agents directly to employer applicant tracking systems across **68 hiring platforms** (65 ATS connectors plus Y Combinator's Work at a Startup, Wellfound employer-posted roles, and USAJOBS) — with zero LinkedIn or Indeed scraping, **40 model-visible MCP tools**, **19 app-only UI tools**, **3 interactive SEP-1865 MCP Apps**, **5 prompts**, and **7 resources**.
 
 ![Backspin MCP Server — Filter Workbench, Job Explorer & Evidence Inspector, and Feed Control Center](assets/mcp-banner.png)
